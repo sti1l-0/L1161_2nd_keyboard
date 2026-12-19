@@ -1,0 +1,19 @@
+[project]
+name = "l1161-tool"
+version = "2.0.0"
+description = "L1161/IINE-reader 蓝牙翻页笔 PC 配置工具 (JoyMi MsgPack 协议, USB/BLE 双通道)"
+requires-python = ">=3.10"
+dependencies = [
+    "bleak>=0.22",
+    "hidapi>=0.14.0",
+]
+
+[project.scripts]
+l1161 = "l1161_tool:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+py-modules = ["l1161_tool"]

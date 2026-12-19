@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">L1161配置器</string>
+    <string name="title_activity_main">L1161配置器</string>
+    <string name="package_name">com.l1161.configurator</string>
+    <string name="custom_url_scheme">com.l1161.configurator</string>
+</resources>

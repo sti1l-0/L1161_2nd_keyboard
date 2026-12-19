@@ -1,0 +1,32 @@
+# Dependencies & build outputs
+node_modules/
+web_configurator/dist/
+web_configurator/tsconfig.tsbuildinfo
+web_configurator/android/.gradle/
+web_configurator/android/build/
+web_configurator/android/app/build/
+web_configurator/android/local.properties
+web_configurator/ios/App/build/
+web_configurator/ios/App/Payload/
+web_configurator/ios/App/*.ipa
+
+# Python / reverse engineering large binaries & caches
+__pycache__/
+*.pyc
+.venv/
+.venv-winrt2/
+*.egg-info/
+base.apk
+*.deb
+*.tar.gz
+*.zip
+apk_extract/
+apk_src/
+extracted/
+kindle-curie/
+.pi/
+.workbuddy/
+pc_tool/l1161_log.txt
+pc_tool/l1161_dump_*.json
+pc_tool/.l1161_recipe.json
+pc_tool/_*
