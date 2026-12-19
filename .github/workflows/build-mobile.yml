@@ -25,7 +25,7 @@ jobs:
           java-version: 21
       - name: Install & Build Web
         run: |
-          npm ci
+          npm install
           npm run build
           npx cap sync android
       - name: Build Debug APK
@@ -51,7 +51,7 @@ jobs:
           node-version: 22
       - name: Install & Build Web
         run: |
-          npm ci
+          npm install
           npm run build
           npx cap sync ios
       - name: Build Unsigned iOS App & Package IPA
